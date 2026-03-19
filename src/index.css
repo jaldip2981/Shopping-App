@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "DM Sans", sans-serif;
+    background-color: #faf7f2;
+    color: #2c1810;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-stone-100 overflow-hidden;
+  }
+  .section-title {
+    @apply font-display text-2xl font-bold text-bark tracking-tight;
+  }
+  .btn-plus {
+    @apply w-8 h-8 rounded-xl bg-sage text-white font-bold hover:bg-opacity-90
+           active:scale-90 transition-all duration-150 flex items-center justify-center
+           text-lg leading-none shadow-sm;
+  }
+  .btn-minus {
+    @apply w-8 h-8 rounded-xl border-2 border-sage text-sage font-bold
+           hover:bg-sage-light active:scale-90 transition-all duration-150
+           flex items-center justify-center text-xl leading-none;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c7b49a;
+  border-radius: 2px;
+}
